@@ -1,6 +1,7 @@
 package ws.missav.dl.ui
 
 import android.annotation.SuppressLint
+import android.graphics.Bitmap
 import android.webkit.WebResourceRequest
 import android.webkit.WebResourceResponse
 import android.webkit.WebView
@@ -62,7 +63,7 @@ fun BrowserScreen(
                             return null
                         }
 
-                        override fun onPageStarted(view: WebView?, url: String?, favicon: Any?) {
+                        override fun onPageStarted(view: WebView?, url: String?, favicon: Bitmap?) {
                             url?.let { pageUrl = it }
                             detected = null
                         }
