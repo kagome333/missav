@@ -1,0 +1,1 @@
+-keep class ws.missav.dl.data.** { *; }
